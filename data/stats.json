@@ -1,14 +1,15 @@
 {
  "total": 5,
  "by_class": {
-  "foundation": 4,
-  "volunteer": 1
+  "foundation": 3,
+  "volunteer": 2
  },
  "by_country": {
-  "DE": 4,
-  "US": 1
+  "DE": 3,
+  "FI": 1,
+  "BG": 1
  },
  "protocol": "VLESS + REALITY + Vision",
- "updated_at": "2026-11-30T04:39:07Z",
+ "updated_at": "2026-11-30T17:30:47Z",
  "source": "OpenRung Volunteer Relay Network"
 }
