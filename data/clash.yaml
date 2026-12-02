@@ -1,6 +1,6 @@
 # NetPulse - 全球网络延迟监测平台
 # 警告：以下配置仅用于网络诊断与性能测试
-# 生成时间: 2026-12-01 07:57:20 UTC
+# 生成时间: 2026-12-02 09:33:18 UTC
 
 mixed-port: 7890
 allow-lan: false
@@ -9,11 +9,11 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: "NetPulse-arctic-swan"
+  - name: "NetPulse-cuddly-eagle"
     type: vless
-    server: 62.83.81.80
+    server: 88.198.149.218
     port: 443
-    uuid: 7671738d-ebd1-46ce-8d62-a02c6b866500
+    uuid: 5248ac44-a2c2-4576-95f4-2280be7a0d5d
     network: tcp
     tls: true
     udp: true
@@ -21,13 +21,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: aJ73BjI2rUD1I5XwFAoGzBPGEtW5n7S2Z7OXUTH29gc
-      short-id: fe9a02c273ae870d
-  - name: "NetPulse-balmy-dingo"
+      public-key: qk7xLRPNERTYYqLOM2pxzTlUjuJquxTqOaNp76L9nRw
+      short-id: 5b1e32bb1b9965c8
+  - name: "NetPulse-gleeful-thistle"
     type: vless
-    server: 62.83.76.104
+    server: 188.245.27.90
     port: 443
-    uuid: 36bb01a0-5e0b-4288-a323-22b54c2bd3b4
+    uuid: 85fcff5c-4bb2-40d0-8ad6-fc2693acb904
     network: tcp
     tls: true
     udp: true
@@ -35,13 +35,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: z6vtcUIBgy-8bSm0PfwtQQ5EojD0mHuCU9_M7oBvE1M
-      short-id: 5ebec8c20e5df049
-  - name: "NetPulse-noble-stingray"
+      public-key: sxKYUsFePiu9-hUkUPTMIv3XD9Hm0AzKB75jUgvUxSY
+      short-id: a87bebb2ee89d809
+  - name: "NetPulse-silly-oriole"
     type: vless
-    server: 23.88.47.215
+    server: 2.29.113.205
     port: 443
-    uuid: a38dec08-4e4e-44be-b413-ce4e82ea3561
+    uuid: aacb1b95-f7d6-435b-8184-2aef4a683efd
     network: tcp
     tls: true
     udp: true
@@ -49,13 +49,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: 6QRRPkpuwCloUBUPs5wm1kFuiliai-QezHoTtQEdYG4
-      short-id: 1868f9389255a3a8
-  - name: "NetPulse-misty-hedgehog"
+      public-key: xkuxiw49VHK_hNn2iJlH7CTXEGlQuThEUfFKbB-uCls
+      short-id: 8c3fcf33ad682cff
+  - name: "NetPulse-amber-coyote"
     type: vless
-    server: 62.83.95.178
+    server: 54.65.226.227
     port: 443
-    uuid: c51703a5-632b-43ad-adb3-ef611df140c7
+    uuid: 44b08784-3a96-45a1-b075-a8e603b968c6
     network: tcp
     tls: true
     udp: true
@@ -63,13 +63,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: DJkCpB76XrCvviggedo7PQAjpoyzEzDynZP3YYEPym0
-      short-id: 499f41c7dd761836
-  - name: "NetPulse-nimble-comet"
+      public-key: Soz0CvGIECn8cu1Ungux5L8NaNXREyYhFdTZ5np5jFE
+      short-id: 29f4b6a43b1bdc98
+  - name: "NetPulse-fond-lizard"
     type: vless
-    server: 2.28.194.230
+    server: 3.37.133.87
     port: 443
-    uuid: c14975a4-18a7-4714-be73-95b645872a4d
+    uuid: 30994f81-6211-4204-b5d0-c4bd19564165
     network: tcp
     tls: true
     udp: true
@@ -77,18 +77,18 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: ox449fU0Iesgm3CxBlGNSU5PrnEBYeAtOqym6DMeyzI
-      short-id: 0c199b5b6842a2b0
+      public-key: xW5J02Wbb2YUdq3Rgf84D9Bbm0vNBBD6xI-eDnZ9DRs
+      short-id: 4cde1ac3aa07daf6
 
 proxy-groups:
   - name: "🚀 自动选择"
     type: url-test
     proxies:
-      - "NetPulse-arctic-swan"
-      - "NetPulse-balmy-dingo"
-      - "NetPulse-noble-stingray"
-      - "NetPulse-misty-hedgehog"
-      - "NetPulse-nimble-comet"
+      - "NetPulse-cuddly-eagle"
+      - "NetPulse-gleeful-thistle"
+      - "NetPulse-silly-oriole"
+      - "NetPulse-amber-coyote"
+      - "NetPulse-fond-lizard"
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -96,11 +96,11 @@ proxy-groups:
   - name: "🎯 手动切换"
     type: select
     proxies:
-      - "NetPulse-arctic-swan"
-      - "NetPulse-balmy-dingo"
-      - "NetPulse-noble-stingray"
-      - "NetPulse-misty-hedgehog"
-      - "NetPulse-nimble-comet"
+      - "NetPulse-cuddly-eagle"
+      - "NetPulse-gleeful-thistle"
+      - "NetPulse-silly-oriole"
+      - "NetPulse-amber-coyote"
+      - "NetPulse-fond-lizard"
       - "🚀 自动选择"
   - name: PROXY
     type: select
