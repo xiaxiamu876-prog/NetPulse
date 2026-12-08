@@ -1,6 +1,6 @@
 # NetPulse - 全球网络延迟监测平台
 # 警告：以下配置仅用于网络诊断与性能测试
-# 生成时间: 2026-12-07 17:39:10 UTC
+# 生成时间: 2026-12-08 05:49:13 UTC
 
 mixed-port: 7890
 allow-lan: false
@@ -9,39 +9,11 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: "NetPulse-noble-stingray"
-    type: vless
-    server: 23.88.47.215
-    port: 443
-    uuid: b6df8e6a-47c4-4903-b7e9-7253a7f001e3
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: www.cloudflare.com
-    reality: true
-    reality-opts:
-      public-key: cb5JhD0_DTMK3mYpwr-iXzUEZa8GqfYj8VsL_LcVGD4
-      short-id: f60bf2899c58df07
-  - name: "NetPulse-lucky-hawk"
-    type: vless
-    server: 62.83.88.110
-    port: 443
-    uuid: c30465da-83d4-4319-b159-743ea49b59f7
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: www.cloudflare.com
-    reality: true
-    reality-opts:
-      public-key: b88O7OuFPpRraTiZUp2yDpJf0fnmI1HUhjfd8BLc9U4
-      short-id: dbaeb1c76be8a712
   - name: "NetPulse-gleeful-thistle"
     type: vless
     server: 188.245.27.90
     port: 443
-    uuid: 647bb1b9-b39b-4c66-92df-5f2a5aa38562
+    uuid: ee7bca09-4710-48e1-99e2-2a683dbb7516
     network: tcp
     tls: true
     udp: true
@@ -51,11 +23,11 @@ proxies:
     reality-opts:
       public-key: r98Zl2dOxq16qxGWjUWtXlL9-hWVWazG-9q0LTufB2Q
       short-id: ade46efae1aefe0a
-  - name: "NetPulse-balmy-dingo"
+  - name: "NetPulse-cosmic-pelican"
     type: vless
-    server: 62.83.76.104
+    server: 3.25.216.38
     port: 443
-    uuid: daa04a9b-e7cf-420a-b428-9fef3eeb1855
+    uuid: ee782518-ec26-43e3-85f8-3431cfc42078
     network: tcp
     tls: true
     udp: true
@@ -63,13 +35,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: z6vtcUIBgy-8bSm0PfwtQQ5EojD0mHuCU9_M7oBvE1M
-      short-id: 5ebec8c20e5df049
-  - name: "NetPulse-fond-lizard"
+      public-key: RHMGXx10HbkbDfjnzhG_6YXdFwJVnTUKgcxgQ-C22VE
+      short-id: db2b8237b3077535
+  - name: "NetPulse-misty-hedgehog"
     type: vless
-    server: 3.37.133.87
+    server: 62.83.95.178
     port: 443
-    uuid: ece1a4c7-c036-4117-809e-63c0683ceb2c
+    uuid: 0641bde8-c222-40c4-83a6-50039af03399
     network: tcp
     tls: true
     udp: true
@@ -77,18 +49,46 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: xW5J02Wbb2YUdq3Rgf84D9Bbm0vNBBD6xI-eDnZ9DRs
-      short-id: 4cde1ac3aa07daf6
+      public-key: DJkCpB76XrCvviggedo7PQAjpoyzEzDynZP3YYEPym0
+      short-id: 499f41c7dd761836
+  - name: "NetPulse-noble-stingray"
+    type: vless
+    server: 23.88.47.215
+    port: 443
+    uuid: ebb89809-0fb9-4d75-b031-0a87402ddbc5
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.cloudflare.com
+    reality: true
+    reality-opts:
+      public-key: cb5JhD0_DTMK3mYpwr-iXzUEZa8GqfYj8VsL_LcVGD4
+      short-id: f60bf2899c58df07
+  - name: "NetPulse-nimble-comet"
+    type: vless
+    server: 2.28.194.230
+    port: 443
+    uuid: a4738bc7-cf74-4440-b1b6-997c29d0bffe
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.cloudflare.com
+    reality: true
+    reality-opts:
+      public-key: GibfcuQwjxDdvBT6pFy9uAk77d2EyuxWWA7hmxRjsA0
+      short-id: ca102c12c48d2242
 
 proxy-groups:
   - name: "🚀 自动选择"
     type: url-test
     proxies:
-      - "NetPulse-noble-stingray"
-      - "NetPulse-lucky-hawk"
       - "NetPulse-gleeful-thistle"
-      - "NetPulse-balmy-dingo"
-      - "NetPulse-fond-lizard"
+      - "NetPulse-cosmic-pelican"
+      - "NetPulse-misty-hedgehog"
+      - "NetPulse-noble-stingray"
+      - "NetPulse-nimble-comet"
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -96,11 +96,11 @@ proxy-groups:
   - name: "🎯 手动切换"
     type: select
     proxies:
-      - "NetPulse-noble-stingray"
-      - "NetPulse-lucky-hawk"
       - "NetPulse-gleeful-thistle"
-      - "NetPulse-balmy-dingo"
-      - "NetPulse-fond-lizard"
+      - "NetPulse-cosmic-pelican"
+      - "NetPulse-misty-hedgehog"
+      - "NetPulse-noble-stingray"
+      - "NetPulse-nimble-comet"
       - "🚀 自动选择"
   - name: PROXY
     type: select
