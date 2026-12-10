@@ -1,6 +1,6 @@
 # NetPulse - 全球网络延迟监测平台
 # 警告：以下配置仅用于网络诊断与性能测试
-# 生成时间: 2026-12-09 19:30:32 UTC
+# 生成时间: 2026-12-10 11:40:35 UTC
 
 mixed-port: 7890
 allow-lan: false
@@ -13,7 +13,7 @@ proxies:
     type: vless
     server: 88.198.149.218
     port: 443
-    uuid: 88258abb-04f9-454b-b8c5-f3834a2f07ad
+    uuid: 2ceb033a-9cdd-4075-b998-bcb36681d8d0
     network: tcp
     tls: true
     udp: true
@@ -23,11 +23,11 @@ proxies:
     reality-opts:
       public-key: NFpVl28fvpzVj0di0nvwIgAJr7DMLFWdOM6zO_7vHDg
       short-id: ad5677b448984153
-  - name: "NetPulse-silly-oriole"
+  - name: "NetPulse-twinkly-jaguar"
     type: vless
-    server: 2.29.113.205
+    server: 43.207.163.30
     port: 443
-    uuid: 42d2b595-d940-49bb-a487-cc23ddd0bed7
+    uuid: 51c1f25e-a95d-469a-824f-cad9d9e77bb3
     network: tcp
     tls: true
     udp: true
@@ -35,27 +35,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: v64Fxp4anVzSFdkoWl6j07QrX_afxRI-qpgCQmUDATk
-      short-id: 35ede62b9167a2af
-  - name: "NetPulse-misty-hedgehog"
-    type: vless
-    server: 62.83.95.178
-    port: 443
-    uuid: 600e65da-bba7-42cf-9fef-b9cf29360e83
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: www.cloudflare.com
-    reality: true
-    reality-opts:
-      public-key: DJkCpB76XrCvviggedo7PQAjpoyzEzDynZP3YYEPym0
-      short-id: 499f41c7dd761836
+      public-key: oV2MPL2MrOnMso2KO8H_gJTDwDji0FOLA3YL587Kwns
+      short-id: 25a95a710af82a7f
   - name: "NetPulse-perky-dingo"
     type: vless
     server: 2.29.218.48
     port: 443
-    uuid: 4008976a-8f42-4b80-abac-68f7762c52bb
+    uuid: 85752d2d-2424-48ca-9ccf-2eb2aa7de72f
     network: tcp
     tls: true
     udp: true
@@ -65,11 +51,25 @@ proxies:
     reality-opts:
       public-key: bIZLBeXEWb85-_UZIHBP64KW74IImSxfxiUEVLgP3Ag
       short-id: 389280ac9ab9b128
+  - name: "NetPulse-arctic-swan"
+    type: vless
+    server: 62.83.81.80
+    port: 443
+    uuid: e88042dd-0d90-4f92-9b8b-0102c954edd2
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.cloudflare.com
+    reality: true
+    reality-opts:
+      public-key: aJ73BjI2rUD1I5XwFAoGzBPGEtW5n7S2Z7OXUTH29gc
+      short-id: fe9a02c273ae870d
   - name: "NetPulse-nimble-comet"
     type: vless
     server: 2.28.194.230
     port: 443
-    uuid: ccea094f-4860-4bff-b9de-07212bcd5f98
+    uuid: a929d1d8-e42b-4990-8104-4843a1373969
     network: tcp
     tls: true
     udp: true
@@ -85,9 +85,9 @@ proxy-groups:
     type: url-test
     proxies:
       - "NetPulse-cuddly-eagle"
-      - "NetPulse-silly-oriole"
-      - "NetPulse-misty-hedgehog"
+      - "NetPulse-twinkly-jaguar"
       - "NetPulse-perky-dingo"
+      - "NetPulse-arctic-swan"
       - "NetPulse-nimble-comet"
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -97,9 +97,9 @@ proxy-groups:
     type: select
     proxies:
       - "NetPulse-cuddly-eagle"
-      - "NetPulse-silly-oriole"
-      - "NetPulse-misty-hedgehog"
+      - "NetPulse-twinkly-jaguar"
       - "NetPulse-perky-dingo"
+      - "NetPulse-arctic-swan"
       - "NetPulse-nimble-comet"
       - "🚀 自动选择"
   - name: PROXY
