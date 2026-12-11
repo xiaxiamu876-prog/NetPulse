@@ -1,6 +1,6 @@
 # NetPulse - 全球网络延迟监测平台
 # 警告：以下配置仅用于网络诊断与性能测试
-# 生成时间: 2026-12-10 11:40:35 UTC
+# 生成时间: 2026-12-11 04:50:33 UTC
 
 mixed-port: 7890
 allow-lan: false
@@ -9,11 +9,11 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: "NetPulse-cuddly-eagle"
+  - name: "NetPulse-spotless-cricket"
     type: vless
-    server: 88.198.149.218
+    server: 62.83.159.64
     port: 443
-    uuid: 2ceb033a-9cdd-4075-b998-bcb36681d8d0
+    uuid: bcde4379-698f-4659-94e4-2ca2f144b272
     network: tcp
     tls: true
     udp: true
@@ -21,13 +21,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: NFpVl28fvpzVj0di0nvwIgAJr7DMLFWdOM6zO_7vHDg
-      short-id: ad5677b448984153
-  - name: "NetPulse-twinkly-jaguar"
+      public-key: DdqctpKe9ZhPQ5uSQbDFykqsAjWNEpI5UIn9PeJ7TGo
+      short-id: b580ca5bc7b7ce52
+  - name: "NetPulse-silly-oriole"
     type: vless
-    server: 43.207.163.30
+    server: 2.29.113.205
     port: 443
-    uuid: 51c1f25e-a95d-469a-824f-cad9d9e77bb3
+    uuid: 7716b000-fe4e-445b-9e67-5845e3baa520
     network: tcp
     tls: true
     udp: true
@@ -35,13 +35,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: oV2MPL2MrOnMso2KO8H_gJTDwDji0FOLA3YL587Kwns
-      short-id: 25a95a710af82a7f
-  - name: "NetPulse-perky-dingo"
+      public-key: NtfgmEL0JW4XAiPiKi1RjF6zLFy3ZrnmMjB8rrBIvEY
+      short-id: e6ddf51ea9aa4195
+  - name: "NetPulse-shiny-crane"
     type: vless
-    server: 2.29.218.48
+    server: 2.28.70.17
     port: 443
-    uuid: 85752d2d-2424-48ca-9ccf-2eb2aa7de72f
+    uuid: 2da32868-7e83-4011-b076-5f7b85e34943
     network: tcp
     tls: true
     udp: true
@@ -49,13 +49,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: bIZLBeXEWb85-_UZIHBP64KW74IImSxfxiUEVLgP3Ag
-      short-id: 389280ac9ab9b128
-  - name: "NetPulse-arctic-swan"
+      public-key: 7TzVBDrkCYFng0ZvH-f3H8yZ7c2aDjNVFIvaOHPMphA
+      short-id: 2475ee2254a26ec1
+  - name: "NetPulse-dreamy-boulder"
     type: vless
-    server: 62.83.81.80
+    server: 178.104.169.46
     port: 443
-    uuid: e88042dd-0d90-4f92-9b8b-0102c954edd2
+    uuid: 1b06ed52-3fa3-4673-b6bf-a0532b578221
     network: tcp
     tls: true
     udp: true
@@ -63,13 +63,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: aJ73BjI2rUD1I5XwFAoGzBPGEtW5n7S2Z7OXUTH29gc
-      short-id: fe9a02c273ae870d
+      public-key: 3IDwmgxWxw3Nj2L25D6ktERdayOjaGfQovIsMmTV4iY
+      short-id: fc8601f95711bc2d
   - name: "NetPulse-nimble-comet"
     type: vless
     server: 2.28.194.230
     port: 443
-    uuid: a929d1d8-e42b-4990-8104-4843a1373969
+    uuid: f3d7f147-9a12-4dae-ba6f-9b99f26af0fb
     network: tcp
     tls: true
     udp: true
@@ -77,17 +77,17 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: GibfcuQwjxDdvBT6pFy9uAk77d2EyuxWWA7hmxRjsA0
-      short-id: ca102c12c48d2242
+      public-key: hlnVcORTy6XtDEDEFFQAo-yvjGpmgt3uTMOFUqTf-XQ
+      short-id: dfa79518390d5d13
 
 proxy-groups:
   - name: "🚀 自动选择"
     type: url-test
     proxies:
-      - "NetPulse-cuddly-eagle"
-      - "NetPulse-twinkly-jaguar"
-      - "NetPulse-perky-dingo"
-      - "NetPulse-arctic-swan"
+      - "NetPulse-spotless-cricket"
+      - "NetPulse-silly-oriole"
+      - "NetPulse-shiny-crane"
+      - "NetPulse-dreamy-boulder"
       - "NetPulse-nimble-comet"
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -96,10 +96,10 @@ proxy-groups:
   - name: "🎯 手动切换"
     type: select
     proxies:
-      - "NetPulse-cuddly-eagle"
-      - "NetPulse-twinkly-jaguar"
-      - "NetPulse-perky-dingo"
-      - "NetPulse-arctic-swan"
+      - "NetPulse-spotless-cricket"
+      - "NetPulse-silly-oriole"
+      - "NetPulse-shiny-crane"
+      - "NetPulse-dreamy-boulder"
       - "NetPulse-nimble-comet"
       - "🚀 自动选择"
   - name: PROXY
