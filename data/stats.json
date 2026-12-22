@@ -4,11 +4,10 @@
   "foundation": 5
  },
  "by_country": {
-  "AT": 2,
-  "DE": 2,
+  "DE": 4,
   "NL": 1
  },
  "protocol": "VLESS + REALITY + Vision",
- "updated_at": "2026-12-22T13:01:16Z",
+ "updated_at": "2026-12-22T22:32:54Z",
  "source": "OpenRung Volunteer Relay Network"
 }
