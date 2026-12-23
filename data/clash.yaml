@@ -1,6 +1,6 @@
 # NetPulse - 全球网络延迟监测平台
 # 警告：以下配置仅用于网络诊断与性能测试
-# 生成时间: 2026-12-23 12:45:51 UTC
+# 生成时间: 2026-12-23 22:19:44 UTC
 
 mixed-port: 7890
 allow-lan: false
@@ -13,7 +13,7 @@ proxies:
     type: vless
     server: 62.83.159.64
     port: 443
-    uuid: d04feeaa-aed1-4655-97a3-2a269618661c
+    uuid: f3013d05-3e56-4c2a-997e-5c8cb7d94a13
     network: tcp
     tls: true
     udp: true
@@ -23,39 +23,11 @@ proxies:
     reality-opts:
       public-key: J4f4--3er0fOuLV3-J7GZgoMHMKPYx6DMlpXlRvQqAI
       short-id: f1e53399fe2f6f64
-  - name: "NetPulse-giddy-viper"
-    type: vless
-    server: 152.53.113.218
-    port: 443
-    uuid: f00839db-d8c9-440e-a4d9-cb9d1ae995c1
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: www.cloudflare.com
-    reality: true
-    reality-opts:
-      public-key: rm9KFVVWg4nBVQOmoDgCrddTMKKwBet8y3_aQ1M-bDc
-      short-id: 30759b1f5af4c271
-  - name: "NetPulse-balmy-dingo"
-    type: vless
-    server: 62.83.76.104
-    port: 443
-    uuid: 85a7af77-1956-4848-9a1c-43ca4623c832
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: www.cloudflare.com
-    reality: true
-    reality-opts:
-      public-key: Y5JUIHDqEb2TpM5wrMZEWYnG7f9l20ROyjvbcZTqFWo
-      short-id: 9fb228cbf25e0975
   - name: "NetPulse-candid-mallard"
     type: vless
     server: 62.83.165.26
     port: 443
-    uuid: 0794b77f-6851-4b2e-bb1e-df710cfb3688
+    uuid: 4247f4a7-e8de-411b-b421-948d88ab685c
     network: tcp
     tls: true
     udp: true
@@ -65,11 +37,39 @@ proxies:
     reality-opts:
       public-key: zHdDDLlFkgrV3h7VvDCugYxHYO69NgaV8PqYexKk0G8
       short-id: d90e4e7b194093b7
+  - name: "NetPulse-balmy-dingo"
+    type: vless
+    server: 62.83.76.104
+    port: 443
+    uuid: 0b54534e-8a59-4322-a916-3b0e0293ed2f
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.cloudflare.com
+    reality: true
+    reality-opts:
+      public-key: Y5JUIHDqEb2TpM5wrMZEWYnG7f9l20ROyjvbcZTqFWo
+      short-id: 9fb228cbf25e0975
+  - name: "NetPulse-zesty-lynx"
+    type: vless
+    server: 62.83.167.50
+    port: 443
+    uuid: 2caf55e9-cefb-4bce-b323-a729ad9fec79
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.cloudflare.com
+    reality: true
+    reality-opts:
+      public-key: DD1nkAJGGJlv-naNGdXFgePYRDCr1x8WQk2jc8V0i3A
+      short-id: 8294bd02ab8da20f
   - name: "NetPulse-nimble-comet"
     type: vless
     server: 2.28.194.230
     port: 443
-    uuid: 093fb589-36bf-48db-bada-47590481945e
+    uuid: 02f2195c-028d-4f2d-9850-80ea8dd44ce6
     network: tcp
     tls: true
     udp: true
@@ -85,9 +85,9 @@ proxy-groups:
     type: url-test
     proxies:
       - "NetPulse-spotless-cricket"
-      - "NetPulse-giddy-viper"
-      - "NetPulse-balmy-dingo"
       - "NetPulse-candid-mallard"
+      - "NetPulse-balmy-dingo"
+      - "NetPulse-zesty-lynx"
       - "NetPulse-nimble-comet"
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -97,9 +97,9 @@ proxy-groups:
     type: select
     proxies:
       - "NetPulse-spotless-cricket"
-      - "NetPulse-giddy-viper"
-      - "NetPulse-balmy-dingo"
       - "NetPulse-candid-mallard"
+      - "NetPulse-balmy-dingo"
+      - "NetPulse-zesty-lynx"
       - "NetPulse-nimble-comet"
       - "🚀 自动选择"
   - name: PROXY
