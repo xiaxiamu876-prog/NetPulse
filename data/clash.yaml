@@ -1,6 +1,6 @@
 # NetPulse - 全球网络延迟监测平台
 # 警告：以下配置仅用于网络诊断与性能测试
-# 生成时间: 2026-12-25 12:42:40 UTC
+# 生成时间: 2026-12-25 22:14:10 UTC
 
 mixed-port: 7890
 allow-lan: false
@@ -13,7 +13,7 @@ proxies:
     type: vless
     server: 62.83.180.165
     port: 443
-    uuid: da966464-039b-4602-aff9-0f1576f5e785
+    uuid: f2786725-c93d-423f-b975-70a47fdc3cf5
     network: tcp
     tls: true
     udp: true
@@ -23,11 +23,11 @@ proxies:
     reality-opts:
       public-key: lw0TOIcnQjn4e8-RCR195XeLUjqN_jB4Cs2yez5_4AY
       short-id: a846bd78fe982fa0
-  - name: "NetPulse-bright-cobra"
+  - name: "NetPulse-tender-camel"
     type: vless
-    server: 152.53.121.191
+    server: 152.53.105.248
     port: 443
-    uuid: 6ff3e16b-1be8-441e-bc74-b4091beebdbf
+    uuid: f5e8eab7-d651-461a-a71b-4809fba89834
     network: tcp
     tls: true
     udp: true
@@ -35,13 +35,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: xEiPxrDG2WHD26JAG7fMzlOWeo1nos5xjDEseyBUkS0
-      short-id: efa07594055be868
-  - name: "NetPulse-spotless-cricket"
+      public-key: 5tDRW-938yOT8lDHTM7yL1VxHwJ6fhFRkFwLYJJcyGI
+      short-id: e6729cc2db1544c3
+  - name: "NetPulse-perky-dingo"
     type: vless
-    server: 62.83.159.64
+    server: 2.29.218.48
     port: 443
-    uuid: cdbc96e2-c6bf-475d-8b1e-8efc00351dc3
+    uuid: 0f155dd1-66ea-4c98-afd6-00054689737e
     network: tcp
     tls: true
     udp: true
@@ -49,13 +49,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: J4f4--3er0fOuLV3-J7GZgoMHMKPYx6DMlpXlRvQqAI
-      short-id: f1e53399fe2f6f64
+      public-key: bIZLBeXEWb85-_UZIHBP64KW74IImSxfxiUEVLgP3Ag
+      short-id: 389280ac9ab9b128
   - name: "NetPulse-loyal-ibex"
     type: vless
     server: 62.83.157.99
     port: 443
-    uuid: 94614233-1043-4a84-a918-968e761d3dab
+    uuid: 83d9a703-1954-467c-acc2-83c4a4ea90c8
     network: tcp
     tls: true
     udp: true
@@ -69,7 +69,7 @@ proxies:
     type: vless
     server: 2.28.194.230
     port: 443
-    uuid: 278b6c11-9639-462e-a427-1354e4b3c8b3
+    uuid: a97b90d5-8066-4187-8d88-6bfb1a370787
     network: tcp
     tls: true
     udp: true
@@ -85,8 +85,8 @@ proxy-groups:
     type: url-test
     proxies:
       - "NetPulse-fearless-lynx"
-      - "NetPulse-bright-cobra"
-      - "NetPulse-spotless-cricket"
+      - "NetPulse-tender-camel"
+      - "NetPulse-perky-dingo"
       - "NetPulse-loyal-ibex"
       - "NetPulse-nimble-comet"
     url: http://www.gstatic.com/generate_204
@@ -97,8 +97,8 @@ proxy-groups:
     type: select
     proxies:
       - "NetPulse-fearless-lynx"
-      - "NetPulse-bright-cobra"
-      - "NetPulse-spotless-cricket"
+      - "NetPulse-tender-camel"
+      - "NetPulse-perky-dingo"
       - "NetPulse-loyal-ibex"
       - "NetPulse-nimble-comet"
       - "🚀 自动选择"
