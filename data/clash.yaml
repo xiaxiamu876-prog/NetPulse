@@ -1,6 +1,6 @@
 # NetPulse - 全球网络延迟监测平台
 # 警告：以下配置仅用于网络诊断与性能测试
-# 生成时间: 2026-12-27 21:37:06 UTC
+# 生成时间: 2026-12-28 03:32:06 UTC
 
 mixed-port: 7890
 allow-lan: false
@@ -9,11 +9,39 @@ log-level: info
 ipv6: false
 
 proxies:
+  - name: "NetPulse-bright-cobra"
+    type: vless
+    server: 152.53.121.191
+    port: 443
+    uuid: 04c71b5b-c6dd-40ab-a8ab-c035253770c9
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.cloudflare.com
+    reality: true
+    reality-opts:
+      public-key: xEiPxrDG2WHD26JAG7fMzlOWeo1nos5xjDEseyBUkS0
+      short-id: efa07594055be868
+  - name: "NetPulse-loyal-ibex"
+    type: vless
+    server: 62.83.157.99
+    port: 443
+    uuid: 5ebd46d6-bcbb-4dc5-b57a-0e45d41f7984
+    network: tcp
+    tls: true
+    udp: true
+    flow: xtls-rprx-vision
+    servername: www.cloudflare.com
+    reality: true
+    reality-opts:
+      public-key: XdlfNSSD5WoiR_KIN85Le2ounW2BIlhIBFnJF683SmY
+      short-id: bbfd62d653e4727b
   - name: "NetPulse-lucky-hawk"
     type: vless
     server: 62.83.88.110
     port: 443
-    uuid: 23c3ac71-d72a-4a48-9b8d-a21f99567123
+    uuid: 92789f80-4d70-401d-9bd8-d0a7a6f1514d
     network: tcp
     tls: true
     udp: true
@@ -23,11 +51,11 @@ proxies:
     reality-opts:
       public-key: qPkRc-5Ch-Qt2g_5XloF3FL8uuGr-ij6nsHqnTTLdnk
       short-id: 38427c846ba2780a
-  - name: "NetPulse-minty-tundra"
+  - name: "NetPulse-zesty-lynx"
     type: vless
-    server: 159.195.25.54
+    server: 62.83.167.50
     port: 443
-    uuid: 49b2b95d-45c1-4616-8cfa-b76a86be3041
+    uuid: 410b3f4a-a422-471c-9f65-840f3065cc3b
     network: tcp
     tls: true
     udp: true
@@ -35,41 +63,13 @@ proxies:
     servername: www.cloudflare.com
     reality: true
     reality-opts:
-      public-key: Q4bD2VR8ukSTmK_54M7cnWhUSOtN6vX1gvPiHFm6GHM
-      short-id: 758e9cf80020f194
-  - name: "NetPulse-arctic-swan"
-    type: vless
-    server: 62.83.81.80
-    port: 443
-    uuid: 68184d7a-ffd6-4e0a-9fd8-a5f8334c0e46
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: www.cloudflare.com
-    reality: true
-    reality-opts:
-      public-key: _XoIwhVSJU1I0zl29NJgn4iu1lDFBJGC1VUXf4fvuDU
-      short-id: a759399b114c6667
-  - name: "NetPulse-golden-birch"
-    type: vless
-    server: 159.195.26.250
-    port: 443
-    uuid: be2bfd96-cefc-45fd-9577-42a79ce5b929
-    network: tcp
-    tls: true
-    udp: true
-    flow: xtls-rprx-vision
-    servername: www.cloudflare.com
-    reality: true
-    reality-opts:
-      public-key: Yp8-cuY9eAWWnPZIOutkH30Ow7qD0pSVABukBkGdORE
-      short-id: f6f7ff3129d30f98
+      public-key: DD1nkAJGGJlv-naNGdXFgePYRDCr1x8WQk2jc8V0i3A
+      short-id: 8294bd02ab8da20f
   - name: "NetPulse-nimble-comet"
     type: vless
     server: 2.28.194.230
     port: 443
-    uuid: 8aea30a4-aa16-4a0e-a082-155f8e8f97bb
+    uuid: 7b4b5d96-f402-4a4f-9a86-1d8fdccf4ed4
     network: tcp
     tls: true
     udp: true
@@ -84,10 +84,10 @@ proxy-groups:
   - name: "🚀 自动选择"
     type: url-test
     proxies:
+      - "NetPulse-bright-cobra"
+      - "NetPulse-loyal-ibex"
       - "NetPulse-lucky-hawk"
-      - "NetPulse-minty-tundra"
-      - "NetPulse-arctic-swan"
-      - "NetPulse-golden-birch"
+      - "NetPulse-zesty-lynx"
       - "NetPulse-nimble-comet"
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -96,10 +96,10 @@ proxy-groups:
   - name: "🎯 手动切换"
     type: select
     proxies:
+      - "NetPulse-bright-cobra"
+      - "NetPulse-loyal-ibex"
       - "NetPulse-lucky-hawk"
-      - "NetPulse-minty-tundra"
-      - "NetPulse-arctic-swan"
-      - "NetPulse-golden-birch"
+      - "NetPulse-zesty-lynx"
       - "NetPulse-nimble-comet"
       - "🚀 自动选择"
   - name: PROXY
